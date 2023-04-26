@@ -1,0 +1,2 @@
+- Scheduled using Airflow and UC4.
+- Workloads are mostly written in SQL and executed using shell or Python scripts.
