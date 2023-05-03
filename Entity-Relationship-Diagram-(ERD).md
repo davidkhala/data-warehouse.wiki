@@ -5,3 +5,4 @@ aka. Entity–relationship model
 - [dbschema](https://dbschema.com/)
   - Connect to any Database & Reverse Engineer the Schema
   - [DB Support list](https://dbschema.com/databases.html)
+  - Personal quote: $19.6 / month
