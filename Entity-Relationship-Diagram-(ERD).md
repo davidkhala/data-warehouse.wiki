@@ -1,0 +1,2 @@
+aka. Entity–relationship model
+
