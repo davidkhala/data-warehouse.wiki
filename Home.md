@@ -11,3 +11,11 @@ Welcome to the data-warehouse wiki!
 - It simplifies business processes, as the logical model represents detailed business objects.
 - Flexibility: it’s easier to update the data warehouse in case there’s any change in the business requirements or source data.
 - Adopter: Converged database (Oracle)
+
+# Kimball data warehouse
+- a bunch of pre-defined processes and practices used for developing, designing & maintaining a data warehouse by applying the bottom-up approach for these processing.
+- The Kimball approach to data warehouse lifecycle is also referred to as the business dimensional lifestyle approach
+
+- Build steps
+  1. dimensional data marts are created first
+  2. The data sources are then identified and fetched from various sources and loaded.
