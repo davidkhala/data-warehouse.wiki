@@ -1,4 +1,4 @@
-aka. Entity–relationship model
+aka. Entity–relationship model 实体关系模型
 # Vendor
 - [QuickDBD](https://www.quickdatabasediagrams.com/)
   - Support MySQL, Oracle, SQL Server
