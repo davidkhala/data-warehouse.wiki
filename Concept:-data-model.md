@@ -8,7 +8,13 @@ aka. Entity–relationship model 实体关系模型
 [Archimate modelling](https://www.archimatetool.com/)
 
 ## SQL Database Modeler(sqldbm)
-
+- Free Plan: 
+  - 1 active project
+  - No version control: Only current revision accessible
+  - 1 table at a time for Forward Engineering
+  - Reverse Engineering
+- minimum paid plan: [Basic] $50 /month, $500 / year
+  
 ## [QuickDBD](https://www.quickdatabasediagrams.com/)
 Support MySQL, Oracle, SQL Server
 ## [dbschema](https://dbschema.com/)
