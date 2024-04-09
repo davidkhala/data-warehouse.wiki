@@ -23,4 +23,6 @@ Support MySQL, Oracle, SQL Server
 - [DB Support list](https://dbschema.com/databases.html)
 - Personal quote: $19.6 / month
 
+## SAP PowerDesigner
+- dedicated for Sybase
 
