@@ -1,0 +1,1 @@
+https://www.techtarget.com/searchdatamanagement/tip/7-data-modeling-techniques-and-concepts-for-business
