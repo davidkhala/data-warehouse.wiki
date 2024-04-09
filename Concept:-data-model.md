@@ -6,6 +6,8 @@ aka. Entity–relationship model 实体关系模型
 # Vendors
 ## Archi
 [Archimate modelling](https://www.archimatetool.com/)
+## CA ERwin Data Modeler
+- seafood price
 
 ## SQL Database Modeler(sqldbm)
 - Free Plan: 
@@ -27,5 +29,6 @@ Support MySQL, Oracle, SQL Server
 - dedicated for Sybase
 
 ## Oracle SQL Developer Data Modeler
-- [free download](https://www.oracle.com/database/sqldeveloper/technologies/sql-data-modeler/download/)
+- free
+- [download](https://www.oracle.com/database/sqldeveloper/technologies/sql-data-modeler/download/)
 
