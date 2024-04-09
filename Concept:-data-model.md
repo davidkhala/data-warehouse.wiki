@@ -26,3 +26,6 @@ Support MySQL, Oracle, SQL Server
 ## SAP PowerDesigner
 - dedicated for Sybase
 
+## Oracle SQL Developer Data Modeler
+- [free download](https://www.oracle.com/database/sqldeveloper/technologies/sql-data-modeler/download/)
+
