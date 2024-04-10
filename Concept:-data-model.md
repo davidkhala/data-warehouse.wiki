@@ -31,3 +31,7 @@ Support MySQL, Oracle, SQL Server
 ## Oracle SQL Developer Data Modeler
 - free
 - [download](https://www.oracle.com/database/sqldeveloper/technologies/sql-data-modeler/download/)
+- export: https://docs.oracle.com/en/database/oracle/sql-developer-data-modeler/23.1/dmdug/data-modeler-dialogs.html#GUID-4EA7C94C-0C3E-4939-9916-746843E002EC
+- Git: [Data Modeler release 19.2] Data Modeler provides a Git client for using Git versioning with Data Modeler designs
+  - [usage](https://docs.oracle.com/en/database/oracle/sql-developer-data-modeler/23.1/dmdug/data-modeler-concepts-usage.html#GUID-CA841FDF-A16A-4BD0-827E-05EE9A43E87A) 
+- Tutorial: https://docs.oracle.com/en/database/oracle/sql-developer-data-modeler/23.1/dmdug/data-modeler-tutorial.html#GUID-32A6A171-AEAF-41C6-8920-E0BF7F4E6442
