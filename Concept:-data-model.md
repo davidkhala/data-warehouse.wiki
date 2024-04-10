@@ -32,3 +32,5 @@ Support MySQL, Oracle, SQL Server
 - free
 - [download](https://www.oracle.com/database/sqldeveloper/technologies/sql-data-modeler/download/)
 
+## Hitachi Pentaho Kettle
+https://github.com/pentaho/pentaho-kettle
