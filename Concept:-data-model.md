@@ -24,9 +24,11 @@ Support MySQL, Oracle, SQL Server
 - Connect to any Database & Reverse Engineer the Schema
 - [DB Support list](https://dbschema.com/databases.html)
 - [download](https://dbschema.com/download.html)
-### Tier
+### [Tier](https://dbschema.com/editions.html)
 - Personal quote: $19.6 / month
-- Community 
+- Unsupported in Community Edition
+  - Save Model to File
+  - Visual Query Builder
 
 ## SAP PowerDesigner
 - dedicated for Sybase
