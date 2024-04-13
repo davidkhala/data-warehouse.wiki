@@ -19,3 +19,6 @@ Welcome to the data-warehouse wiki!
 - Build steps
   1. dimensional data marts are created first
   2. The data sources are then identified and fetched from various sources and loaded.
+
+# links
+- [data model](https://github.com/davidkhala/data/blob/main/model/README.md)
