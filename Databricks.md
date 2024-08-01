@@ -4,14 +4,16 @@
 [rename a column](https://stackoverflow.com/a/72788438/4229693)
 - https://docs.databricks.com/en/delta/column-mapping.html
 
+# Databricks Cloud
 # Community Cloud
 
 Community Edition is a limited, single node version of Databricks for personal or educational use.
 
-# SaaS on select cloud provider
+# Premium Cloud
+select cloud provider to deploy
 
 
-## select GCP
+## GCP
 https://accounts.gcp.databricks.com/workspaces
 - Asia available region: `asia-northeast1` Tokyo, `asia-south1` Mumbai, `asia-southeast1` Singapore. No Hongkong region.
 
