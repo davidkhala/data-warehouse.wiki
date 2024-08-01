@@ -9,6 +9,9 @@
 
 Community Edition is a limited, single node version of Databricks for personal or educational use.
 
+My workspaces
+- https://community.cloud.databricks.com/?o=4222148548437687
+- https://community.cloud.databricks.com/?o=1347980698165620
 # Premium Cloud
 select cloud provider to deploy
 
