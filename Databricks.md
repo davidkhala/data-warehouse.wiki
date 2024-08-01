@@ -5,9 +5,12 @@
 - https://docs.databricks.com/en/delta/column-mapping.html
 
 # Community Cloud
-Community Edition is a limited, single node version of Databricks for personal or educational use.
-- 
 
+Community Edition is a limited, single node version of Databricks for personal or educational use.
+
+# SaaS on select cloud provider
+- [GCP](https://accounts.gcp.databricks.com/workspaces)
+- 
 # Pricing
 
 
