@@ -4,7 +4,14 @@
 [rename a column](https://stackoverflow.com/a/72788438/4229693)
 - https://docs.databricks.com/en/delta/column-mapping.html
 
+# Community Cloud
+Community Edition is a limited, single node version of Databricks for personal or educational use.
+- 
+
 # Pricing
+
+
+## PAYG
 - $1 per Databricks consumption unit.
 
 ```
