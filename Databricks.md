@@ -3,3 +3,20 @@
 
 [rename a column](https://stackoverflow.com/a/72788438/4229693)
 - https://docs.databricks.com/en/delta/column-mapping.html
+
+# Pricing
+- $1 per Databricks consumption unit.
+
+```
+    Premium Jobs Compute: 0.15/DBU
+    Premium Jobs Compute (Photon): 0.15/DBU
+    Premium All-purpose Compute: 0.55/DBU
+    Premium All-purpose Compute (Photon): 0.55/DBU
+    Premium DLT Core Compute: 0.20/DBU
+    Premium DLT Core Compute: (Photon) 0.20/DBU
+    Premium DLT Pro Compute: 0.25/DBU
+    Premium DLT Pro Compute (Photon): 0.25/DBU
+    Premium DLT Advanced Compute: 0.36/DBU
+    Premium DLT Advanced Compute (Photon): 0.36/DBU
+    Premium SQL Compute: 0.22/DBU
+```
