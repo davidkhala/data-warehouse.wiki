@@ -9,8 +9,12 @@
 Community Edition is a limited, single node version of Databricks for personal or educational use.
 
 # SaaS on select cloud provider
-- [GCP](https://accounts.gcp.databricks.com/workspaces)
-- 
+
+
+## select GCP
+https://accounts.gcp.databricks.com/workspaces
+- Asia available region: `asia-northeast1` Tokyo, `asia-south1` Mumbai, `asia-southeast1` Singapore. No Hongkong region.
+
 # Pricing
 
 
