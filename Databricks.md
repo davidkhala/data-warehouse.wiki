@@ -42,3 +42,16 @@ My workspaces
     Premium DLT Advanced Compute (Photon): 0.36/DBU
     Premium SQL Compute: 0.22/DBU
 ```
+
+
+## [Delta Live Tables](https://www.databricks.com/product/delta-live-tables)
+pipeline `Product edition` is defined by `Delta Live Tables Classic`
+
+- Core (classic): streaming or batch pipelines in SQL and Python
+- Pro (classic): + handle CDC from any data source
+- Advanced (classic): + quality expectations and monitoring
+
+Compared to classic, the current Delta Live Tables tier is Serverless
+- Standard (discontinued for new customers)
+- Premium: $0.39 / DBU
+- Enterprise: $0.50 / DBU
