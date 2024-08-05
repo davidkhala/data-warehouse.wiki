@@ -1,4 +1,10 @@
 [Azure Databricks](https://github.com/davidkhala/azure-utils/tree/main/data/databricks)
+
+Databricks is [Delta Architecture](https://tinalekse.substack.com/p/lambda-kappa-and-delta-architectures)
+- A three-layered architecture that addresses the limitations of both Kappa and Lambda architectures, and offers the ability to update and delete data in real time.
+- Neither Kappa nor lambda
+
+
 # DDL
 
 [rename a column](https://stackoverflow.com/a/72788438/4229693)
