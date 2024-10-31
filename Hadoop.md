@@ -4,4 +4,5 @@ In the early days of Hadoop, big data was by definition a monolithic and central
 - [Trino](https://github.com/davidkhala/data-warehouse/wiki/Trino)
 - [Hive](https://github.com/davidkhala/data-warehouse/wiki/Hive)
 
-
+## Apache Atlas
+Apache下的大数据的元数据管理和数据治理平台，是Hadoop社区为解决Hadoop生态系统的元数据治理问题而产生的开源项目
