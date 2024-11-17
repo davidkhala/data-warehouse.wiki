@@ -7,3 +7,5 @@ Create the industry's first "data warehouse appliance" in 2003
 
 IPO in 2007
 
+# Pricing
+Performance profile and storage: $3.73 USD per hour
