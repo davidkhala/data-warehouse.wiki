@@ -4,6 +4,7 @@ Data skew means the data is not distributed evenly across the distributions
 To avoid, the distribution columns should
 - Has many unique values
   - Does not have NULLs, or has only a few NULLs.
-- not a date column
+- be not a date column
   - If several users are all filtering on today's date, then only single distribution does all the processing work.
-  
+- be used in `JOIN`, `GROUP BY`, `DISTINCT`, `OVER`, and `HAVING` clauses. 
+- be not used in `WHERE` clause
