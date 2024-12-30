@@ -16,5 +16,5 @@ More complexity in design by further normalizing dimension tables
 
 ## Dimension table
 > **Dimension tables** contain descriptive information about the data in the fact tables.
-- typically have a small number of rows and are used to provide context for the data in the fact tables. 
+- **descriptive backdrop**: typically have a small number of rows and are used to provide context for the data in the fact tables. 
 - Think of a dimension table as the *who, what, where, when, why* of your data warehouse
