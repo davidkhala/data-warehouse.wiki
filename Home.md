@@ -18,3 +18,4 @@ aka. **Business dimensional lifestyle approach**
 
 # links
 - [data model](https://github.com/davidkhala/data/blob/main/model/README.md)
+- [table column types](https://github.com/davidkhala/database/wiki/table-column)
