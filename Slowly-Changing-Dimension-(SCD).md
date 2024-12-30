@@ -11,6 +11,10 @@
 
 > type 1 and type 2 are the most frequently used
 
+# Practice
+>  It's crucial to identify the appropriate version of the dimension record to ensure the correct [surrogate key](https://github.com/davidkhala/database/wiki/table-column#surrogate-key) is used.
+
+
 # Reference
 - [StreamSet](https://docs.streamsets.com/controlhub/latest/help/transformer/Processors/SCDimension.html)
 - https://adatis.co.uk/introduction-to-slowly-changing-dimensions-scd-types/
