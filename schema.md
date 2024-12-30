@@ -8,3 +8,13 @@ denormalized dimension tables
 ## Snowflake schema
 More complexity in design by further normalizing dimension tables
 - more JOIN between dimension tables
+
+## Fact table
+> **Fact tables** contain the numerical data that you want to analyze.
+- typically have a large number of rows and are the primary source of data for analysis. 
+
+
+## Dimension table
+> **Dimension tables** contain descriptive information about the data in the fact tables.
+- typically have a small number of rows and are used to provide context for the data in the fact tables. 
+- Think of a dimension table as the *who, what, where, when, why* of your data warehouse
