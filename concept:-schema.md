@@ -1,5 +1,11 @@
 [Database tables schema design choices for analytical use](https://www.thoughtspot.com/data-trends/data-modeling/star-schema-vs-snowflake-schema)
 
+## Normalize and Denormalize
+
+Denormalize
+- 代价：数据冗余，预处理
+- 收益：读取速度
+
 ## Star Schema
 denormalized dimension tables
 - More storage space in use 
