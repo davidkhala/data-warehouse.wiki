@@ -1,6 +1,7 @@
 # Reference
 [forgetcode.com: blogs for syntax](https://forgetcode.com/Teradata/1298-Common-Table-Expressions-CTE)
 
+[whitepaper: benchmark](https://www.teradata.com/getattachment/70ce540f-027f-4670-844d-74d0dd3bc457/cloud-based-analytics-platforms-comparison-v5.pdf?lang=en-us)
 
 # Partner
 
