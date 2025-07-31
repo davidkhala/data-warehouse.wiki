@@ -3,8 +3,8 @@ current workspace
 
 # worksheet: the workbench
 Each worksheet has a context, that consists of:
-- Role
+- Role: e.g. SYSADMIN
 - Warehouse
-- Database & Schema
+- Database & Schema: e.g. SNOWFLAKE_SAMPLE_DATA
 
 Streamlit Apps
