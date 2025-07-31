@@ -6,3 +6,5 @@ Each worksheet has a context, that consists of:
 - Role
 - Warehouse
 - Database & Schema
+
+Streamlit Apps
