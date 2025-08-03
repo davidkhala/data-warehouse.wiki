@@ -1,6 +1,8 @@
 current workspace
 - https://shdgtbx-qi67211.snowflakecomputing.com
 
+# Snowsight: the new web UI
+
 # worksheet: the workbench
 Each worksheet has a context, that consists of:
 - Role: e.g. `SYSADMIN`
