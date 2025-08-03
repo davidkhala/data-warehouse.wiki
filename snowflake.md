@@ -9,9 +9,11 @@ Each worksheet has a context, that consists of:
 
 Streamlit Apps
 
-# Cortex
+# Cortex Studio
 native AI and ML platform
 
-## Cortex Studio
+Inference services: model serving
+- Not available for trial accounts
+
 ## Cortex Analyst
 ## Cortex Search
