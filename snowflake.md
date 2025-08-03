@@ -9,5 +9,5 @@ Each worksheet has a context, that consists of:
 
 Streamlit Apps
 
-# Snowflake Cortex
+# Cortex
 native AI and ML platform
