@@ -8,3 +8,6 @@ Each worksheet has a context, that consists of:
 - Database & Schema: e.g. `SNOWFLAKE_SAMPLE_DATA`
 
 Streamlit Apps
+
+# Snowflake Cortex
+native AI and ML platform
