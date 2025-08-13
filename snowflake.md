@@ -1,5 +1,6 @@
-current workspace
-- https://shdgtbx-qi67211.snowflakecomputing.com
+
+# [Editions](https://docs.snowflake.com/en/user-guide/intro-editions)
+
 
 # Snowsight: the new web UI
 
