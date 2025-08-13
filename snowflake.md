@@ -1,6 +1,6 @@
 
 # [Editions](https://docs.snowflake.com/en/user-guide/intro-editions)
-
+> If you would like to [change an account’s edition](https://docs.snowflake.com/en/user-guide/organizations-manage-accounts-editions), contact [Snowflake Support](https://docs.snowflake.com/user-guide/contacting-support).
 
 # Snowsight: the new web UI
 
