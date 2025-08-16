@@ -2,6 +2,19 @@
 # [Editions](https://docs.snowflake.com/en/user-guide/intro-editions)
 > If you would like to [change an account’s edition](https://docs.snowflake.com/en/user-guide/organizations-manage-accounts-editions), contact [Snowflake Support](https://docs.snowflake.com/user-guide/contacting-support).
 
+## Enterprise
+Key values
+- [Extended data retention period](https://docs.snowflake.com/en/user-guide/data-time-travel.html#label-data-retention-specifying)
+  - from 24 hours to 90 days
+- fine-grained data security
+  - [Column-level Security](https://docs.snowflake.com/en/user-guide/security-column-intro)
+  - [Row-level Security](https://docs.snowflake.com/en/user-guide/security-row-intro)
+- [Materialized views](https://docs.snowflake.com/en/user-guide/views-materialized)
+
+[pricing sample 1](https://yukidata.com/blog/snowflake-costs-pricing-guide/)
+- When On-Demand, Storage, AWS US East Region: $40 per TB per month
+- When Pre-Purchase, Storage, AWS US East Region: $23 per TB per month
+
 # Snowsight: the new web UI
 
 # worksheet: the workbench
