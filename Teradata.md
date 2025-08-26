@@ -1,3 +1,11 @@
+# History
+- 1979: coauthor by Caltech and Citibank
+- 1984: release first database all-in-one **DBC/1012**
+- 1992: acquired by NCR
+- 2007: spin out from NCR
+- 2018: release Vantage Cloud
+
+
 # Reference
 [forgetcode.com: blogs for syntax](https://forgetcode.com/Teradata/1298-Common-Table-Expressions-CTE)
 
