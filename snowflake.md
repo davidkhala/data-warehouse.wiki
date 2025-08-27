@@ -41,10 +41,13 @@ Inference services: model serving
 ## Cortex Analyst
 ## Cortex Search
 
-# [Data Heroes Community](https://community.snowflake.com/s/)
+# Community
+Partners
+- [service partner: Protiviti Hong Kong](https://www.protiviti.com/hk-en/snowflake)
+## [Data Heroes Community](https://community.snowflake.com/s/)
 
 
-## [Snowflake User Groups](https://usergroups.snowflake.com/)
+### [Snowflake User Groups](https://usergroups.snowflake.com/)
 - use another account system than main community
 - [User Group Chapters](https://usergroups.snowflake.com/chapters/)
   - There is no chapter in Greater China 
