@@ -46,3 +46,5 @@ Inference services: model serving
 
 ## [Snowflake User Groups](https://usergroups.snowflake.com/)
 - use another account system than main community
+- [User Group Chapters](https://usergroups.snowflake.com/chapters/)
+  - There is no chapter in Greater China 
