@@ -44,6 +44,7 @@ Inference services: model serving
 # Community
 Partners
 - [service partner: Protiviti Hong Kong](https://www.protiviti.com/hk-en/snowflake)
+- [service partner: Infinite Lambda](https://infinitelambda.com/)
 ## [Data Heroes Community](https://community.snowflake.com/s/)
 
 
