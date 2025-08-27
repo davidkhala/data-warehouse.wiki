@@ -42,3 +42,7 @@ Inference services: model serving
 ## Cortex Search
 
 # [Data Heroes Community](https://community.snowflake.com/s/)
+
+
+## [Snowflake User Groups](https://usergroups.snowflake.com/)
+- use another account system than main community
