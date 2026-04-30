@@ -6,7 +6,9 @@
 - 2013年4月，从 EMC 剥离，分拆出来的公司名为 Pivotal Software
 - 2019年，被 VMWare 收购，Pivotal 品牌更名为 VMWare Tanzu
 - 2023年，被 Broadcom 收购
-- 2024年5月，归档，走向闭源
+- 2024年5月，归档，走向闭源. In May 2024, Tanzu by Broadcom made the decision to close source the Greenplum Database project.
+  - All future releases of Greenplum will released as part of the `VMware Tanzu Data Suite`
+
 Fork
 - Apache Cloudberry
   - 源自 Pivotal Greenplum 数据库的开源版本，但采用了更新的 PostgreSQL 内核，并提供更多高级企业功能
