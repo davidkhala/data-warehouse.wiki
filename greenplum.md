@@ -13,5 +13,5 @@ Fork
 - Apache Cloudberry
   - 源自 Pivotal Greenplum 数据库的开源版本，但采用了更新的 PostgreSQL 内核，并提供更多高级企业功能
 
-# VMware Tanzu Greenplum
+# Broadcom Tanzu Greenplum
 - No verified container image on DockerHub
